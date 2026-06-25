@@ -1,9 +1,9 @@
 {
-  "name": "opencode-dev",
-  "dockerFile": "Dockerfile",
+  "name": "dev-container",
+  "dockerFile": "./Dockerfile",
   "context": "..",
   "features": {},
-   "waitFor": "initializeCommand",
+  //"waitFor": "initializeCommand",
   //"postAttachCommand": "opencode",
   "customizations": {
     "vscode": {
