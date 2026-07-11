@@ -3,8 +3,6 @@
   "dockerFile": "./Dockerfile",
   "context": "..",
   "features": {},
-  //"waitFor": "initializeCommand",
-  //"postAttachCommand": "opencode",
   "customizations": {
     "vscode": {
       "settings": {
