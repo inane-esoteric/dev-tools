@@ -1,0 +1,14 @@
+{
+  "name": "dev-container",
+  "dockerFile": "./Dockerfile",
+  "context": "..",
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "terminal.integrated.shellIntegration.enabled": true
+      }
+    }
+  }
+}
