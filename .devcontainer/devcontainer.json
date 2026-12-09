@@ -1,8 +1,10 @@
 {
   "name": "dev-container",
-  "dockerFile": "./Dockerfile",
-  "context": "..",
-  "features": {},
+  "dockerFile": "./dockerfiles/base.dockerfile",
+  "features": {
+    "./features/git-cli": {},
+    "./features/pi-dev": {}
+  },
   "customizations": {
     "vscode": {
       "settings": {
@@ -10,5 +12,6 @@
         "terminal.integrated.shellIntegration.enabled": true
       }
     }
-  }
+  },
+  "remoteUser": "developer"
 }
